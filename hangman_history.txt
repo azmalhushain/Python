@@ -1,0 +1,34 @@
+
+=============================================
+Player Name : ajmal
+Word        : SOFTWARE
+Result      : Lose
+Duration    : 134.8 seconds
+Date & Time : 2025-11-10 11:18:15
+Moves:
+   Letter: A at 11:16:04
+   Letter: D at 11:16:08
+   Letter: G at 11:16:10
+   Letter: L at 11:16:14
+   Letter: E at 11:16:19
+   Letter: O at 11:16:27
+   Letter: H at 11:16:31
+   Letter: B at 11:16:42
+   Letter: J at 11:18:15
+=============================================
+
+=============================================
+Player Name : ajmal
+Word        : HANGMAN
+Result      : Win
+Duration    : 125.3 seconds
+Date & Time : 2025-11-10 11:20:32
+Moves:
+   Letter: A at 11:19:26
+   Letter: E at 11:19:31
+   Letter: T at 11:19:36
+   Letter: H at 11:20:21
+   Letter: G at 11:20:25
+   Letter: M at 11:20:28
+   Letter: N at 11:20:31
+=============================================

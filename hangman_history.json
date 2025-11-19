@@ -1,0 +1,1256 @@
+[
+  {
+    "player": "AJMAL ",
+    "word": "ROYAL ENFIELD",
+    "result": "Lose",
+    "duration_seconds": 24.6,
+    "moves": [
+      {
+        "letter": "H",
+        "time": "10:37:16"
+      },
+      {
+        "letter": "T",
+        "time": "10:37:15"
+      },
+      {
+        "letter": "K",
+        "time": "10:37:12"
+      },
+      {
+        "letter": "L",
+        "time": "10:37:11"
+      },
+      {
+        "letter": "P",
+        "time": "10:37:10"
+      },
+      {
+        "letter": "Q",
+        "time": "10:37:08"
+      },
+      {
+        "letter": "W",
+        "time": "10:37:07"
+      },
+      {
+        "letter": "Z",
+        "time": "10:37:05"
+      },
+      {
+        "letter": "O",
+        "time": "10:36:59"
+      }
+    ],
+    "timestamp": "2025-11-17T10:37:20.805945"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SRK",
+    "result": "Lose",
+    "duration_seconds": 16.2,
+    "moves": [
+      {
+        "letter": "J",
+        "time": "21:31:42"
+      },
+      {
+        "letter": "U",
+        "time": "21:31:42"
+      },
+      {
+        "letter": "T",
+        "time": "21:31:41"
+      },
+      {
+        "letter": "G",
+        "time": "21:31:40"
+      },
+      {
+        "letter": "R",
+        "time": "21:31:40"
+      },
+      {
+        "letter": "M",
+        "time": "21:31:39"
+      },
+      {
+        "letter": "D",
+        "time": "21:31:39"
+      },
+      {
+        "letter": "K",
+        "time": "21:31:38"
+      },
+      {
+        "letter": "L",
+        "time": "21:31:37"
+      }
+    ],
+    "timestamp": "2025-11-16T21:31:45.090965"
+  },
+  {
+    "player": "AJMAL",
+    "word": "KATRINA KAIF",
+    "result": "Lose",
+    "duration_seconds": 25.6,
+    "moves": [
+      {
+        "letter": "Q",
+        "time": "21:31:16"
+      },
+      {
+        "letter": "W",
+        "time": "21:31:15"
+      },
+      {
+        "letter": "E",
+        "time": "21:31:12"
+      },
+      {
+        "letter": "R",
+        "time": "21:31:09"
+      },
+      {
+        "letter": "T",
+        "time": "21:31:09"
+      },
+      {
+        "letter": "A",
+        "time": "21:31:08"
+      },
+      {
+        "letter": "K",
+        "time": "21:31:07"
+      },
+      {
+        "letter": "J",
+        "time": "21:31:06"
+      },
+      {
+        "letter": "I",
+        "time": "21:31:04"
+      },
+      {
+        "letter": "P",
+        "time": "21:31:01"
+      },
+      {
+        "letter": "L",
+        "time": "21:30:59"
+      },
+      {
+        "letter": "M",
+        "time": "21:30:57"
+      }
+    ],
+    "timestamp": "2025-11-16T21:31:20.348286"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 27.0,
+    "moves": [
+      {
+        "letter": "S",
+        "time": "21:30:48"
+      },
+      {
+        "letter": "T",
+        "time": "21:30:44"
+      },
+      {
+        "letter": "I",
+        "time": "21:30:43"
+      },
+      {
+        "letter": "J",
+        "time": "21:30:41"
+      },
+      {
+        "letter": "K",
+        "time": "21:30:40"
+      },
+      {
+        "letter": "G",
+        "time": "21:30:40"
+      },
+      {
+        "letter": "P",
+        "time": "21:30:39"
+      },
+      {
+        "letter": "R",
+        "time": "21:30:38"
+      },
+      {
+        "letter": "L",
+        "time": "21:30:36"
+      }
+    ],
+    "timestamp": "2025-11-16T21:30:50.765956"
+  },
+  {
+    "player": "ajmal",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 6.0,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "21:28:05"
+      },
+      {
+        "letter": "R",
+        "time": "21:28:05"
+      },
+      {
+        "letter": "S",
+        "time": "21:28:04"
+      }
+    ],
+    "timestamp": "2025-11-11T21:28:07.603795"
+  },
+  {
+    "player": "AJMAL",
+    "word": "FERRARI",
+    "result": "Win",
+    "duration_seconds": 4.1,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "19:00:56"
+      },
+      {
+        "letter": "A",
+        "time": "19:00:56"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:55"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:55"
+      },
+      {
+        "letter": "F",
+        "time": "19:00:55"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:57.377715"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 1.6,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "19:00:52"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:51"
+      },
+      {
+        "letter": "S",
+        "time": "19:00:51"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:52.659610"
+  },
+  {
+    "player": "AJMAL",
+    "word": "FERRARI",
+    "result": "Win",
+    "duration_seconds": 5.3,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "19:00:49"
+      },
+      {
+        "letter": "A",
+        "time": "19:00:49"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:47"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:47"
+      },
+      {
+        "letter": "F",
+        "time": "19:00:47"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:50.403111"
+  },
+  {
+    "player": "AJMAL",
+    "word": "MESSI",
+    "result": "Win",
+    "duration_seconds": 4.4,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "19:00:43"
+      },
+      {
+        "letter": "S",
+        "time": "19:00:43"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:42"
+      },
+      {
+        "letter": "M",
+        "time": "19:00:42"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:44.509408"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 1.9,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "19:00:39"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:38"
+      },
+      {
+        "letter": "S",
+        "time": "19:00:38"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:39.375249"
+  },
+  {
+    "player": "AJMAL",
+    "word": "MESSI",
+    "result": "Win",
+    "duration_seconds": 3.5,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "19:00:36"
+      },
+      {
+        "letter": "S",
+        "time": "19:00:36"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:35"
+      },
+      {
+        "letter": "M",
+        "time": "19:00:35"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:37.171286"
+  },
+  {
+    "player": "AJMAL",
+    "word": "FERRARI",
+    "result": "Win",
+    "duration_seconds": 6.0,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "19:00:32"
+      },
+      {
+        "letter": "O",
+        "time": "19:00:31"
+      },
+      {
+        "letter": "A",
+        "time": "19:00:30"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:30"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:29"
+      },
+      {
+        "letter": "F",
+        "time": "19:00:29"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:33.020899"
+  },
+  {
+    "player": "AJMAL",
+    "word": "ROYAL ENFIELD",
+    "result": "Win",
+    "duration_seconds": 8.4,
+    "moves": [
+      {
+        "letter": "D",
+        "time": "19:00:25"
+      },
+      {
+        "letter": "I",
+        "time": "19:00:24"
+      },
+      {
+        "letter": "F",
+        "time": "19:00:24"
+      },
+      {
+        "letter": "N",
+        "time": "19:00:23"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:23"
+      },
+      {
+        "letter": "L",
+        "time": "19:00:22"
+      },
+      {
+        "letter": "A",
+        "time": "19:00:22"
+      },
+      {
+        "letter": "Y",
+        "time": "19:00:22"
+      },
+      {
+        "letter": "O",
+        "time": "19:00:22"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:22"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:26.187183"
+  },
+  {
+    "player": "AJMAL",
+    "word": "ROYAL ENFIELD",
+    "result": "Win",
+    "duration_seconds": 6.6,
+    "moves": [
+      {
+        "letter": "D",
+        "time": "19:00:15"
+      },
+      {
+        "letter": "S",
+        "time": "19:00:14"
+      },
+      {
+        "letter": "I",
+        "time": "19:00:13"
+      },
+      {
+        "letter": "F",
+        "time": "19:00:13"
+      },
+      {
+        "letter": "N",
+        "time": "19:00:13"
+      },
+      {
+        "letter": "E",
+        "time": "19:00:12"
+      },
+      {
+        "letter": "L",
+        "time": "19:00:12"
+      },
+      {
+        "letter": "A",
+        "time": "19:00:11"
+      },
+      {
+        "letter": "Y",
+        "time": "19:00:11"
+      },
+      {
+        "letter": "O",
+        "time": "19:00:10"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:10"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:16.917984"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 2.9,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "19:00:07"
+      },
+      {
+        "letter": "R",
+        "time": "19:00:07"
+      },
+      {
+        "letter": "S",
+        "time": "19:00:07"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:08.461865"
+  },
+  {
+    "player": "AJMAL",
+    "word": "FERRARI",
+    "result": "Win",
+    "duration_seconds": 78.2,
+    "moves": [
+      {
+        "letter": "E",
+        "time": "19:00:03"
+      },
+      {
+        "letter": "U",
+        "time": "18:59:06"
+      },
+      {
+        "letter": "I",
+        "time": "18:58:58"
+      },
+      {
+        "letter": "R",
+        "time": "18:58:57"
+      },
+      {
+        "letter": "F",
+        "time": "18:58:55"
+      },
+      {
+        "letter": "M",
+        "time": "18:58:53"
+      },
+      {
+        "letter": "A",
+        "time": "18:58:52"
+      },
+      {
+        "letter": "L",
+        "time": "18:58:52"
+      }
+    ],
+    "timestamp": "2025-11-10T19:00:04.803198"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 2.4,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "18:58:42"
+      },
+      {
+        "letter": "R",
+        "time": "18:58:42"
+      },
+      {
+        "letter": "S",
+        "time": "18:58:42"
+      }
+    ],
+    "timestamp": "2025-11-10T18:58:45.118814"
+  },
+  {
+    "player": "AJMAL",
+    "word": "ROYAL ENFIELD",
+    "result": "Win",
+    "duration_seconds": 7.3,
+    "moves": [
+      {
+        "letter": "D",
+        "time": "18:58:38"
+      },
+      {
+        "letter": "S",
+        "time": "18:58:37"
+      },
+      {
+        "letter": "I",
+        "time": "18:58:37"
+      },
+      {
+        "letter": "F",
+        "time": "18:58:37"
+      },
+      {
+        "letter": "N",
+        "time": "18:58:36"
+      },
+      {
+        "letter": "E",
+        "time": "18:58:36"
+      },
+      {
+        "letter": "L",
+        "time": "18:58:35"
+      },
+      {
+        "letter": "A",
+        "time": "18:58:34"
+      },
+      {
+        "letter": "Y",
+        "time": "18:58:34"
+      },
+      {
+        "letter": "O",
+        "time": "18:58:34"
+      },
+      {
+        "letter": "R",
+        "time": "18:58:34"
+      }
+    ],
+    "timestamp": "2025-11-10T18:58:40.576536"
+  },
+  {
+    "player": "AJMAL",
+    "word": "KATRINA KAIF",
+    "result": "Win",
+    "duration_seconds": 8.8,
+    "moves": [
+      {
+        "letter": "F",
+        "time": "18:58:29"
+      },
+      {
+        "letter": "G",
+        "time": "18:58:28"
+      },
+      {
+        "letter": "N",
+        "time": "18:58:26"
+      },
+      {
+        "letter": "I",
+        "time": "18:58:26"
+      },
+      {
+        "letter": "R",
+        "time": "18:58:26"
+      },
+      {
+        "letter": "T",
+        "time": "18:58:26"
+      },
+      {
+        "letter": "A",
+        "time": "18:58:25"
+      },
+      {
+        "letter": "K",
+        "time": "18:58:25"
+      }
+    ],
+    "timestamp": "2025-11-10T18:58:31.574416"
+  },
+  {
+    "player": "AJMAL",
+    "word": "TAJ MAHAL",
+    "result": "Win",
+    "duration_seconds": 8.6,
+    "moves": [
+      {
+        "letter": "H",
+        "time": "18:58:18"
+      },
+      {
+        "letter": "L",
+        "time": "18:58:17"
+      },
+      {
+        "letter": "M",
+        "time": "18:58:17"
+      },
+      {
+        "letter": "J",
+        "time": "18:58:17"
+      },
+      {
+        "letter": "A",
+        "time": "18:58:16"
+      },
+      {
+        "letter": "T",
+        "time": "18:58:16"
+      }
+    ],
+    "timestamp": "2025-11-10T18:58:20.817579"
+  },
+  {
+    "player": "AJMAL",
+    "word": "DANGAL",
+    "result": "Win",
+    "duration_seconds": 5.5,
+    "moves": [
+      {
+        "letter": "L",
+        "time": "18:58:08"
+      },
+      {
+        "letter": "G",
+        "time": "18:58:07"
+      },
+      {
+        "letter": "N",
+        "time": "18:58:07"
+      },
+      {
+        "letter": "A",
+        "time": "18:58:07"
+      },
+      {
+        "letter": "D",
+        "time": "18:58:07"
+      }
+    ],
+    "timestamp": "2025-11-10T18:58:10.141961"
+  },
+  {
+    "player": "AJMAL",
+    "word": "TAJ MAHAL",
+    "result": "Win",
+    "duration_seconds": 6.7,
+    "moves": [
+      {
+        "letter": "L",
+        "time": "18:58:01"
+      },
+      {
+        "letter": "H",
+        "time": "18:58:00"
+      },
+      {
+        "letter": "M",
+        "time": "18:57:58"
+      },
+      {
+        "letter": "J",
+        "time": "18:57:58"
+      },
+      {
+        "letter": "A",
+        "time": "18:57:58"
+      },
+      {
+        "letter": "T",
+        "time": "18:57:57"
+      }
+    ],
+    "timestamp": "2025-11-10T18:58:02.675951"
+  },
+  {
+    "player": "AJMAL",
+    "word": "SHOLAY",
+    "result": "Win",
+    "duration_seconds": 34.8,
+    "moves": [
+      {
+        "letter": "H",
+        "time": "18:57:51"
+      },
+      {
+        "letter": "Y",
+        "time": "18:57:49"
+      },
+      {
+        "letter": "L",
+        "time": "18:57:48"
+      },
+      {
+        "letter": "S",
+        "time": "18:57:44"
+      },
+      {
+        "letter": "O",
+        "time": "18:57:42"
+      },
+      {
+        "letter": "U",
+        "time": "18:57:38"
+      },
+      {
+        "letter": "A",
+        "time": "18:57:35"
+      },
+      {
+        "letter": "V",
+        "time": "18:57:34"
+      },
+      {
+        "letter": "D",
+        "time": "18:57:22"
+      }
+    ],
+    "timestamp": "2025-11-10T18:57:54.343150"
+  },
+  {
+    "player": "AJMAL",
+    "word": "KATRINA KAIF",
+    "result": "Win",
+    "duration_seconds": 41.7,
+    "moves": [
+      {
+        "letter": "F",
+        "time": "18:57:11"
+      },
+      {
+        "letter": "S",
+        "time": "18:57:05"
+      },
+      {
+        "letter": "N",
+        "time": "18:56:57"
+      },
+      {
+        "letter": "I",
+        "time": "18:56:56"
+      },
+      {
+        "letter": "R",
+        "time": "18:56:56"
+      },
+      {
+        "letter": "T",
+        "time": "18:56:55"
+      },
+      {
+        "letter": "A",
+        "time": "18:56:54"
+      },
+      {
+        "letter": "K",
+        "time": "18:56:53"
+      },
+      {
+        "letter": "P",
+        "time": "18:56:48"
+      }
+    ],
+    "timestamp": "2025-11-10T18:57:16.621358"
+  },
+  {
+    "player": "ajmal",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 126.3,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "12:05:28"
+      },
+      {
+        "letter": "R",
+        "time": "12:05:27"
+      },
+      {
+        "letter": "S",
+        "time": "12:05:27"
+      },
+      {
+        "letter": "C",
+        "time": "12:05:04"
+      }
+    ],
+    "timestamp": "2025-11-10T12:05:30.705082"
+  },
+  {
+    "player": "ajmal",
+    "word": "MESSI",
+    "result": "Win",
+    "duration_seconds": 15.4,
+    "moves": [
+      {
+        "letter": "S",
+        "time": "11:41:36"
+      },
+      {
+        "letter": "E",
+        "time": "11:41:36"
+      },
+      {
+        "letter": "M",
+        "time": "11:41:35"
+      },
+      {
+        "letter": "F",
+        "time": "11:41:33"
+      },
+      {
+        "letter": "K",
+        "time": "11:41:27"
+      },
+      {
+        "letter": "V",
+        "time": "11:41:27"
+      },
+      {
+        "letter": "I",
+        "time": "11:41:26"
+      },
+      {
+        "letter": "R",
+        "time": "11:41:26"
+      },
+      {
+        "letter": "C",
+        "time": "11:41:25"
+      }
+    ],
+    "timestamp": "2025-11-10T11:41:41.066240"
+  },
+  {
+    "player": "ajmal",
+    "word": "DANGAL",
+    "result": "Win",
+    "duration_seconds": 11.9,
+    "moves": [
+      {
+        "letter": "L",
+        "time": "11:41:18"
+      },
+      {
+        "letter": "G",
+        "time": "11:41:17"
+      },
+      {
+        "letter": "N",
+        "time": "11:41:16"
+      },
+      {
+        "letter": "A",
+        "time": "11:41:14"
+      },
+      {
+        "letter": "D",
+        "time": "11:41:14"
+      }
+    ],
+    "timestamp": "2025-11-10T11:41:21.066443"
+  },
+  {
+    "player": "ajmal",
+    "word": "SRK",
+    "result": "Win",
+    "duration_seconds": 11.9,
+    "moves": [
+      {
+        "letter": "K",
+        "time": "11:38:36"
+      },
+      {
+        "letter": "R",
+        "time": "11:38:35"
+      },
+      {
+        "letter": "S",
+        "time": "11:38:35"
+      }
+    ],
+    "timestamp": "2025-11-10T11:38:38.084580"
+  },
+  {
+    "player": "ajmal",
+    "word": "DANGAL",
+    "result": "Win",
+    "duration_seconds": 25.5,
+    "moves": [
+      {
+        "letter": "L",
+        "time": "11:38:22"
+      },
+      {
+        "letter": "G",
+        "time": "11:38:20"
+      },
+      {
+        "letter": "N",
+        "time": "11:38:20"
+      },
+      {
+        "letter": "A",
+        "time": "11:38:19"
+      },
+      {
+        "letter": "D",
+        "time": "11:38:15"
+      },
+      {
+        "letter": "I",
+        "time": "11:38:14"
+      },
+      {
+        "letter": "S",
+        "time": "11:38:07"
+      }
+    ],
+    "timestamp": "2025-11-10T11:38:24.673108"
+  },
+  {
+    "player": "ajmal",
+    "word": "ROYAL ENFIELD",
+    "result": "Win",
+    "duration_seconds": 22.4,
+    "moves": [
+      {
+        "letter": "D",
+        "time": "11:37:53"
+      },
+      {
+        "letter": "I",
+        "time": "11:37:48"
+      },
+      {
+        "letter": "F",
+        "time": "11:37:48"
+      },
+      {
+        "letter": "N",
+        "time": "11:37:48"
+      },
+      {
+        "letter": "E",
+        "time": "11:37:46"
+      },
+      {
+        "letter": "A",
+        "time": "11:37:45"
+      },
+      {
+        "letter": "L",
+        "time": "11:37:43"
+      },
+      {
+        "letter": "Y",
+        "time": "11:37:42"
+      },
+      {
+        "letter": "O",
+        "time": "11:37:42"
+      },
+      {
+        "letter": "R",
+        "time": "11:37:40"
+      }
+    ],
+    "timestamp": "2025-11-10T11:37:56.640123"
+  },
+  {
+    "player": "ajmal",
+    "word": "MESSI",
+    "result": "Win",
+    "duration_seconds": 13.2,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "11:37:27"
+      },
+      {
+        "letter": "S",
+        "time": "11:37:27"
+      },
+      {
+        "letter": "E",
+        "time": "11:37:26"
+      },
+      {
+        "letter": "M",
+        "time": "11:37:25"
+      }
+    ],
+    "timestamp": "2025-11-10T11:37:31.384348"
+  },
+  {
+    "player": "AJMAL",
+    "word": "COMPILER",
+    "result": "Win",
+    "duration_seconds": 48.0,
+    "moves": [
+      {
+        "letter": "R",
+        "time": "11:30:48"
+      },
+      {
+        "letter": "L",
+        "time": "11:30:46"
+      },
+      {
+        "letter": "C",
+        "time": "11:30:42"
+      },
+      {
+        "letter": "P",
+        "time": "11:30:37"
+      },
+      {
+        "letter": "T",
+        "time": "11:30:34"
+      },
+      {
+        "letter": "E",
+        "time": "11:30:30"
+      },
+      {
+        "letter": "N",
+        "time": "11:30:28"
+      },
+      {
+        "letter": "O",
+        "time": "11:30:21"
+      },
+      {
+        "letter": "U",
+        "time": "11:30:19"
+      },
+      {
+        "letter": "M",
+        "time": "11:30:15"
+      },
+      {
+        "letter": "W",
+        "time": "11:30:11"
+      },
+      {
+        "letter": "I",
+        "time": "11:30:08"
+      }
+    ],
+    "timestamp": "2025-11-10T11:30:50.655260"
+  },
+  {
+    "player": "AJMAL",
+    "word": "PYTHON",
+    "result": "Win",
+    "duration_seconds": 25.7,
+    "moves": [
+      {
+        "letter": "N",
+        "time": "11:27:44"
+      },
+      {
+        "letter": "O",
+        "time": "11:27:43"
+      },
+      {
+        "letter": "H",
+        "time": "11:27:43"
+      },
+      {
+        "letter": "T",
+        "time": "11:27:42"
+      },
+      {
+        "letter": "Y",
+        "time": "11:27:41"
+      },
+      {
+        "letter": "P",
+        "time": "11:27:38"
+      },
+      {
+        "letter": "R",
+        "time": "11:27:34"
+      },
+      {
+        "letter": "W",
+        "time": "11:27:25"
+      }
+    ],
+    "timestamp": "2025-11-10T11:27:47.209286"
+  },
+  {
+    "player": "AJMAL",
+    "word": "PROGRAMMING",
+    "result": "Win",
+    "duration_seconds": 54.2,
+    "moves": [
+      {
+        "letter": "I",
+        "time": "11:26:09"
+      },
+      {
+        "letter": "G",
+        "time": "11:26:07"
+      },
+      {
+        "letter": "M",
+        "time": "11:26:02"
+      },
+      {
+        "letter": "R",
+        "time": "11:25:59"
+      },
+      {
+        "letter": "P",
+        "time": "11:25:54"
+      },
+      {
+        "letter": "N",
+        "time": "11:25:50"
+      },
+      {
+        "letter": "O",
+        "time": "11:25:43"
+      },
+      {
+        "letter": "T",
+        "time": "11:25:40"
+      },
+      {
+        "letter": "E",
+        "time": "11:25:30"
+      },
+      {
+        "letter": "U",
+        "time": "11:25:28"
+      },
+      {
+        "letter": "B",
+        "time": "11:25:26"
+      },
+      {
+        "letter": "L",
+        "time": "11:25:23"
+      },
+      {
+        "letter": "J",
+        "time": "11:25:21"
+      },
+      {
+        "letter": "A",
+        "time": "11:25:18"
+      }
+    ],
+    "timestamp": "2025-11-10T11:26:18.670077"
+  }
+]

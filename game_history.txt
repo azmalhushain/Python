@@ -1,0 +1,624 @@
+
+========================================
+Player Name : AJMAL
+Result       : Win
+Duration     : 16.9 seconds
+Start Time   : 2025-11-10 10:56:54
+End Time     : 2025-11-10 10:57:10
+Moves:
+   Player X -> Row:0, Col:0 at 10:57:05
+   Player O -> Row:1, Col:1 at 10:57:06
+   Player X -> Row:0, Col:2 at 10:57:07
+   Player O -> Row:1, Col:2 at 10:57:08
+   Player X -> Row:2, Col:2 at 10:57:09
+   Player O -> Row:1, Col:0 at 10:57:10
+========================================
+
+========================================
+Player Name : AJMAL
+Result       : Win
+Duration     : 14.7 seconds
+Start Time   : 2025-11-10 10:59:29
+End Time     : 2025-11-10 10:59:43
+Moves:
+   Player X -> Row:0, Col:0 at 10:59:36
+   Player O -> Row:0, Col:1 at 10:59:38
+   Player X -> Row:0, Col:2 at 10:59:39
+   Player O -> Row:1, Col:0 at 10:59:40
+   Player X -> Row:1, Col:1 at 10:59:41
+   Player O -> Row:1, Col:2 at 10:59:42
+   Player X -> Row:2, Col:0 at 10:59:43
+========================================
+
+========================================
+Player Name : AJMAL
+Result       : Tie
+Duration     : 16.6 seconds
+Start Time   : 2025-11-10 11:00:05
+End Time     : 2025-11-10 11:00:22
+Moves:
+   Player X -> Row:0, Col:0 at 11:00:11
+   Player O -> Row:0, Col:2 at 11:00:12
+   Player X -> Row:0, Col:1 at 11:00:13
+   Player O -> Row:1, Col:1 at 11:00:14
+   Player X -> Row:1, Col:2 at 11:00:14
+   Player O -> Row:1, Col:0 at 11:00:17
+   Player X -> Row:2, Col:2 at 11:00:19
+   Player O -> Row:2, Col:1 at 11:00:19
+   Player X -> Row:2, Col:0 at 11:00:21
+========================================
+
+========================================
+Player Name : maka
+Result       : Win
+Duration     : 21.2 seconds
+Start Time   : 2025-11-10 11:02:10
+End Time     : 2025-11-10 11:02:32
+Moves:
+   Player X -> Row:0, Col:0 at 11:02:18
+   Player O -> Row:1, Col:1 at 11:02:20
+   Player X -> Row:0, Col:1 at 11:02:23
+   Player O -> Row:0, Col:2 at 11:02:26
+   Player X -> Row:1, Col:0 at 11:02:29
+   Player O -> Row:2, Col:0 at 11:02:31
+========================================
+
+========================================
+Player Name : ajmal
+Result       : Win
+Duration     : 14.0 seconds
+Start Time   : 2025-11-10 11:42:15
+End Time     : 2025-11-10 11:42:29
+Moves:
+   Player X -> Row:0, Col:0 at 11:42:24
+   Player O -> Row:1, Col:1 at 11:42:25
+   Player X -> Row:0, Col:2 at 11:42:26
+   Player O -> Row:1, Col:2 at 11:42:26
+   Player X -> Row:2, Col:2 at 11:42:27
+   Player O -> Row:1, Col:0 at 11:42:28
+========================================
+
+========================================
+Player Name : ajmal
+Result       : Tie
+Duration     : 27.9 seconds
+Start Time   : 2025-11-10 12:06:21
+End Time     : 2025-11-10 12:06:49
+Moves:
+   Player X -> Row:1, Col:1 at 12:06:31
+   Player O -> Row:0, Col:0 at 12:06:33
+   Player X -> Row:1, Col:2 at 12:06:35
+   Player O -> Row:1, Col:0 at 12:06:38
+   Player X -> Row:2, Col:0 at 12:06:39
+   Player O -> Row:0, Col:2 at 12:06:41
+   Player X -> Row:0, Col:1 at 12:06:43
+   Player O -> Row:2, Col:1 at 12:06:45
+   Player X -> Row:2, Col:2 at 12:06:47
+========================================
+
+========================================
+Player Name : ajmal
+Result       : Restarted
+Duration     : 32.4 seconds
+Start Time   : 2025-11-10 12:06:21
+End Time     : 2025-11-10 12:06:53
+Moves:
+   Player X -> Row:1, Col:1 at 12:06:31
+   Player O -> Row:0, Col:0 at 12:06:33
+   Player X -> Row:1, Col:2 at 12:06:35
+   Player O -> Row:1, Col:0 at 12:06:38
+   Player X -> Row:2, Col:0 at 12:06:39
+   Player O -> Row:0, Col:2 at 12:06:41
+   Player X -> Row:0, Col:1 at 12:06:43
+   Player O -> Row:2, Col:1 at 12:06:45
+   Player X -> Row:2, Col:2 at 12:06:47
+========================================
+
+========================================
+Player Name : ajmal
+Result       : Win
+Duration     : 51.8 seconds
+Start Time   : 2025-11-10 12:06:21
+End Time     : 2025-11-10 12:07:12
+Moves:
+   Player X -> Row:1, Col:1 at 12:07:01
+   Player O -> Row:2, Col:1 at 12:07:04
+   Player X -> Row:1, Col:0 at 12:07:05
+   Player O -> Row:1, Col:2 at 12:07:07
+   Player X -> Row:2, Col:2 at 12:07:09
+   Player O -> Row:0, Col:1 at 12:07:11
+   Player X -> Row:0, Col:0 at 12:07:12
+========================================
+
+========================================
+Player Name : AJMAL
+Result       : Win
+Duration     : 16.2 seconds
+Start Time   : 2025-11-10 17:33:05
+End Time     : 2025-11-10 17:33:21
+Moves:
+   Player X -> Row:0, Col:0 at 17:33:12
+   Player O -> Row:1, Col:1 at 17:33:13
+   Player X -> Row:1, Col:2 at 17:33:14
+   Player O -> Row:2, Col:2 at 17:33:15
+   Player X -> Row:2, Col:1 at 17:33:16
+   Player O -> Row:2, Col:0 at 17:33:16
+   Player X -> Row:0, Col:2 at 17:33:18
+   Player O -> Row:1, Col:0 at 17:33:19
+   Player X -> Row:0, Col:1 at 17:33:20
+========================================
+
+========================================
+Player Name : AJMAL
+Result       : Restarted
+Duration     : 21.6 seconds
+Start Time   : 2025-11-10 17:33:05
+End Time     : 2025-11-10 17:33:27
+Moves:
+   Player X -> Row:0, Col:0 at 17:33:12
+   Player O -> Row:1, Col:1 at 17:33:13
+   Player X -> Row:1, Col:2 at 17:33:14
+   Player O -> Row:2, Col:2 at 17:33:15
+   Player X -> Row:2, Col:1 at 17:33:16
+   Player O -> Row:2, Col:0 at 17:33:16
+   Player X -> Row:0, Col:2 at 17:33:18
+   Player O -> Row:1, Col:0 at 17:33:19
+   Player X -> Row:0, Col:1 at 17:33:20
+========================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 14.4 sec
+Start Time : 2025-11-10 17:34:38
+End Time   : 2025-11-10 17:34:52
+Moves:
+   Player X -> Row:0, Col:0 at 17:34:45
+   Player O -> Row:0, Col:2 at 17:34:47
+   Player X -> Row:1, Col:1 at 17:34:49
+   Player O -> Row:2, Col:0 at 17:34:50
+   Player X -> Row:2, Col:2 at 17:34:52
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 41.6 sec
+Start Time : 2025-11-10 17:34:38
+End Time   : 2025-11-10 17:35:19
+Moves:
+   Player X -> Row:0, Col:0 at 17:34:45
+   Player O -> Row:0, Col:2 at 17:34:47
+   Player X -> Row:1, Col:1 at 17:34:49
+   Player O -> Row:2, Col:0 at 17:34:50
+   Player X -> Row:2, Col:2 at 17:34:52
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : PRIYA
+Result     : Win
+Duration   : 6.9 sec
+Start Time : 2025-11-10 17:35:19
+End Time   : 2025-11-10 17:35:26
+Moves:
+   Player X -> Row:1, Col:2 at 17:35:21
+   Player O -> Row:1, Col:0 at 17:35:22
+   Player X -> Row:0, Col:2 at 17:35:23
+   Player O -> Row:0, Col:1 at 17:35:23
+   Player X -> Row:0, Col:0 at 17:35:24
+   Player O -> Row:1, Col:1 at 17:35:24
+   Player X -> Row:2, Col:0 at 17:35:25
+   Player O -> Row:2, Col:1 at 17:35:26
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 11.3 sec
+Start Time : 2025-11-10 17:35:19
+End Time   : 2025-11-10 17:35:31
+Moves:
+   Player X -> Row:1, Col:2 at 17:35:21
+   Player O -> Row:1, Col:0 at 17:35:22
+   Player X -> Row:0, Col:2 at 17:35:23
+   Player O -> Row:0, Col:1 at 17:35:23
+   Player X -> Row:0, Col:0 at 17:35:24
+   Player O -> Row:1, Col:1 at 17:35:24
+   Player X -> Row:2, Col:0 at 17:35:25
+   Player O -> Row:2, Col:1 at 17:35:26
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 9.4 sec
+Start Time : 2025-11-10 17:35:31
+End Time   : 2025-11-10 17:35:40
+Moves:
+   Player X -> Row:0, Col:0 at 17:35:33
+   Player O -> Row:0, Col:2 at 17:35:34
+   Player X -> Row:0, Col:1 at 17:35:35
+   Player O -> Row:1, Col:0 at 17:35:36
+   Player X -> Row:1, Col:1 at 17:35:37
+   Player O -> Row:1, Col:2 at 17:35:38
+   Player X -> Row:2, Col:2 at 17:35:40
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 12.5 sec
+Start Time : 2025-11-10 17:35:31
+End Time   : 2025-11-10 17:35:43
+Moves:
+   Player X -> Row:0, Col:0 at 17:35:33
+   Player O -> Row:0, Col:2 at 17:35:34
+   Player X -> Row:0, Col:1 at 17:35:35
+   Player O -> Row:1, Col:0 at 17:35:36
+   Player X -> Row:1, Col:1 at 17:35:37
+   Player O -> Row:1, Col:2 at 17:35:38
+   Player X -> Row:2, Col:2 at 17:35:40
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 6.3 sec
+Start Time : 2025-11-10 17:35:43
+End Time   : 2025-11-10 17:35:49
+Moves:
+   Player X -> Row:0, Col:0 at 17:35:44
+   Player O -> Row:0, Col:1 at 17:35:45
+   Player X -> Row:0, Col:2 at 17:35:46
+   Player O -> Row:1, Col:0 at 17:35:47
+   Player X -> Row:1, Col:1 at 17:35:47
+   Player O -> Row:1, Col:2 at 17:35:48
+   Player X -> Row:2, Col:0 at 17:35:49
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 11.1 sec
+Start Time : 2025-11-10 17:35:43
+End Time   : 2025-11-10 17:35:54
+Moves:
+   Player X -> Row:0, Col:0 at 17:35:44
+   Player O -> Row:0, Col:1 at 17:35:45
+   Player X -> Row:0, Col:2 at 17:35:46
+   Player O -> Row:1, Col:0 at 17:35:47
+   Player X -> Row:1, Col:1 at 17:35:47
+   Player O -> Row:1, Col:2 at 17:35:48
+   Player X -> Row:2, Col:0 at 17:35:49
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 9.5 sec
+Start Time : 2025-11-10 17:35:54
+End Time   : 2025-11-10 17:36:04
+Moves:
+   Player X -> Row:0, Col:0 at 17:35:55
+   Player O -> Row:0, Col:1 at 17:35:57
+   Player X -> Row:0, Col:2 at 17:35:57
+   Player O -> Row:1, Col:0 at 17:35:59
+   Player X -> Row:1, Col:1 at 17:36:00
+   Player O -> Row:1, Col:2 at 17:36:01
+   Player X -> Row:2, Col:2 at 17:36:03
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 14.3 sec
+Start Time : 2025-11-10 17:35:54
+End Time   : 2025-11-10 17:36:09
+Moves:
+   Player X -> Row:0, Col:0 at 17:35:55
+   Player O -> Row:0, Col:1 at 17:35:57
+   Player X -> Row:0, Col:2 at 17:35:57
+   Player O -> Row:1, Col:0 at 17:35:59
+   Player X -> Row:1, Col:1 at 17:36:00
+   Player O -> Row:1, Col:2 at 17:36:01
+   Player X -> Row:2, Col:2 at 17:36:03
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 9.7 sec
+Start Time : 2025-11-10 17:36:09
+End Time   : 2025-11-10 17:36:18
+Moves:
+   Player X -> Row:0, Col:0 at 17:36:10
+   Player O -> Row:0, Col:1 at 17:36:10
+   Player X -> Row:0, Col:2 at 17:36:11
+   Player O -> Row:1, Col:0 at 17:36:12
+   Player X -> Row:1, Col:1 at 17:36:12
+   Player O -> Row:1, Col:2 at 17:36:13
+   Player X -> Row:2, Col:1 at 17:36:16
+   Player O -> Row:2, Col:0 at 17:36:17
+   Player X -> Row:2, Col:2 at 17:36:18
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 14.0 sec
+Start Time : 2025-11-10 17:36:09
+End Time   : 2025-11-10 17:36:23
+Moves:
+   Player X -> Row:0, Col:0 at 17:36:10
+   Player O -> Row:0, Col:1 at 17:36:10
+   Player X -> Row:0, Col:2 at 17:36:11
+   Player O -> Row:1, Col:0 at 17:36:12
+   Player X -> Row:1, Col:1 at 17:36:12
+   Player O -> Row:1, Col:2 at 17:36:13
+   Player X -> Row:2, Col:1 at 17:36:16
+   Player O -> Row:2, Col:0 at 17:36:17
+   Player X -> Row:2, Col:2 at 17:36:18
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 7.3 sec
+Start Time : 2025-11-10 17:36:23
+End Time   : 2025-11-10 17:36:30
+Moves:
+   Player X -> Row:0, Col:0 at 17:36:24
+   Player O -> Row:0, Col:1 at 17:36:25
+   Player X -> Row:0, Col:2 at 17:36:25
+   Player O -> Row:1, Col:0 at 17:36:26
+   Player X -> Row:1, Col:1 at 17:36:26
+   Player O -> Row:1, Col:2 at 17:36:27
+   Player X -> Row:2, Col:0 at 17:36:30
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : None
+Result     : Restarted
+Duration   : 12.9 sec
+Start Time : 2025-11-10 17:36:23
+End Time   : 2025-11-10 17:36:35
+Moves:
+   Player X -> Row:0, Col:0 at 17:36:24
+   Player O -> Row:0, Col:1 at 17:36:25
+   Player X -> Row:0, Col:2 at 17:36:25
+   Player O -> Row:1, Col:0 at 17:36:26
+   Player X -> Row:1, Col:1 at 17:36:26
+   Player O -> Row:1, Col:2 at 17:36:27
+   Player X -> Row:2, Col:0 at 17:36:30
+=============================================
+
+=============================================
+Match: AJMAL (X) vs PRIYA (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 10.1 sec
+Start Time : 2025-11-10 17:36:35
+End Time   : 2025-11-10 17:36:46
+Moves:
+   Player X -> Row:0, Col:0 at 17:36:37
+   Player O -> Row:0, Col:1 at 17:36:37
+   Player X -> Row:0, Col:2 at 17:36:38
+   Player O -> Row:1, Col:0 at 17:36:39
+   Player X -> Row:1, Col:1 at 17:36:39
+   Player O -> Row:1, Col:2 at 17:36:40
+   Player X -> Row:2, Col:1 at 17:36:41
+   Player O -> Row:2, Col:2 at 17:36:44
+   Player X -> Row:2, Col:0 at 17:36:45
+=============================================
+
+=============================================
+Mode       : Computer
+Difficulty : Hard
+Players    : ajmal (X) vs Computer (O)
+Winner     : Computer
+Result     : Win
+Duration   : 26.2 sec
+Start Time : 2025-11-10 17:43:39
+End Time   : 2025-11-10 17:44:05
+Moves:
+   Player X -> Row:0, Col:0 at 17:43:48
+   Player O -> Row:2, Col:2 at 17:43:49
+   Player X -> Row:1, Col:1 at 17:43:54
+   Player O -> Row:0, Col:1 at 17:43:55
+   Player X -> Row:0, Col:2 at 17:43:57
+   Player O -> Row:2, Col:0 at 17:43:58
+   Player X -> Row:1, Col:0 at 17:44:01
+   Player O -> Row:2, Col:1 at 17:44:02
+=============================================
+
+=============================================
+Mode       : Computer
+Difficulty : Hard
+Players    : ajmal (X) vs Computer (O)
+Winner     : ajmal
+Result     : Win
+Duration   : 14.0 sec
+Start Time : 2025-11-10 17:44:07
+End Time   : 2025-11-10 17:44:21
+Moves:
+   Player X -> Row:0, Col:0 at 17:44:09
+   Player O -> Row:1, Col:0 at 17:44:10
+   Player X -> Row:0, Col:2 at 17:44:12
+   Player O -> Row:0, Col:1 at 17:44:13
+   Player X -> Row:1, Col:1 at 17:44:15
+   Player O -> Row:2, Col:0 at 17:44:16
+   Player X -> Row:2, Col:2 at 17:44:17
+=============================================
+
+=============================================
+Mode       : Player
+Difficulty : N/A
+Players    : AJMAL (X) vs AJMAL1 (O)
+Winner     : AJMAL
+Result     : Win
+Duration   : 39.2 sec
+Start Time : 2025-11-10 17:44:27
+End Time   : 2025-11-10 17:45:06
+Moves:
+   Player X -> Row:0, Col:0 at 17:44:52
+   Player O -> Row:1, Col:1 at 17:44:54
+   Player X -> Row:0, Col:2 at 17:44:56
+   Player O -> Row:2, Col:0 at 17:44:57
+   Player X -> Row:1, Col:0 at 17:44:59
+   Player O -> Row:1, Col:2 at 17:45:00
+   Player X -> Row:0, Col:1 at 17:45:02
+=============================================
+
+==================================================
+Mode       : Player
+Difficulty : N/A
+Players    : EXAMPLE 1 (X) vs EXAMPLE 2 (O)
+Winner     : EXAMPLE 2
+Result     : Win
+Duration   : 30.7 sec
+Start Time : 2025-11-10 17:49:32
+End Time   : 2025-11-10 17:50:03
+Moves:
+  Player X -> Row:0, Col:0 at 17:49:38
+  Player O -> Row:0, Col:2 at 17:49:44
+  Player X -> Row:0, Col:1 at 17:49:46
+  Player O -> Row:1, Col:1 at 17:49:48
+  Player X -> Row:2, Col:0 at 17:49:50
+  Player O -> Row:1, Col:2 at 17:49:52
+  Player X -> Row:2, Col:2 at 17:49:55
+  Player O -> Row:1, Col:0 at 17:49:57
+==================================================
+
+==================================================
+Mode       : Computer
+Difficulty : Hard
+Players    : EXAMPLE 1 (X) vs EXAMPLE 2 (O)
+Winner     : EXAMPLE 2
+Result     : Win
+Duration   : 13.8 sec
+Start Time : 2025-11-10 17:50:13
+End Time   : 2025-11-10 17:50:26
+Moves:
+  Player X -> Row:0, Col:0 at 17:50:15
+  Player O -> Row:1, Col:1 at 17:50:16
+  Player X -> Row:0, Col:2 at 17:50:18
+  Player O -> Row:0, Col:1 at 17:50:18
+  Player X -> Row:2, Col:0 at 17:50:22
+  Player O -> Row:2, Col:1 at 17:50:23
+==================================================
+
+==================================================
+Mode       : Computer
+Difficulty : Hard
+Players    : EXAMPLE 1 (X) vs EXAMPLE 2 (O)
+Winner     : EXAMPLE 2
+Result     : Win
+Duration   : 14.8 sec
+Start Time : 2025-11-10 17:50:31
+End Time   : 2025-11-10 17:50:45
+Moves:
+  Player X -> Row:0, Col:1 at 17:50:38
+  Player O -> Row:0, Col:0 at 17:50:38
+  Player X -> Row:1, Col:1 at 17:50:39
+  Player O -> Row:2, Col:1 at 17:50:39
+  Player X -> Row:1, Col:2 at 17:50:40
+  Player O -> Row:1, Col:0 at 17:50:41
+  Player X -> Row:0, Col:2 at 17:50:41
+  Player O -> Row:2, Col:0 at 17:50:42
+==================================================
+
+==================================================
+Mode: Player | Difficulty: Easy
+Player 1 (X) vs Player 2 (O)
+Result: X
+Duration: 16s
+Moves:
+ ('X', 0, 0, '18:55:35')
+ ('O', 0, 1, '18:55:36')
+ ('X', 0, 2, '18:55:38')
+ ('O', 1, 0, '18:55:39')
+ ('X', 1, 1, '18:55:40')
+ ('O', 1, 2, '18:55:41')
+ ('X', 2, 1, '18:55:42')
+ ('O', 2, 2, '18:55:45')
+ ('X', 2, 0, '18:55:47')
+==================================================
+
+==================================================
+Mode: Player | Difficulty: Easy
+Player 1 (X) vs Player 2 (O)
+Result: Tie
+Duration: 10s
+Moves:
+ ('X', 0, 1, '19:43:56')
+ ('O', 1, 1, '19:43:57')
+ ('X', 0, 2, '19:43:58')
+ ('O', 1, 2, '19:43:59')
+ ('X', 2, 2, '19:44:00')
+ ('O', 2, 0, '19:44:00')
+ ('X', 1, 0, '19:44:01')
+ ('O', 0, 0, '19:44:02')
+ ('X', 2, 1, '19:44:04')
+==================================================
+
+==================================================
+Mode: Player | Difficulty: Easy
+Player 1 (X) vs Player 2 (O)
+Result: Tie
+Duration: 17s
+Moves:
+ ('X', 0, 0, '19:45:36')
+ ('O', 0, 1, '19:45:38')
+ ('X', 0, 2, '19:45:39')
+ ('O', 1, 1, '19:45:40')
+ ('X', 2, 1, '19:45:42')
+ ('O', 2, 0, '19:45:42')
+ ('X', 1, 0, '19:45:44')
+ ('O', 1, 2, '19:45:46')
+ ('X', 2, 2, '19:45:47')
+==================================================
+
+==================================================
+Mode: Computer | Difficulty: Easy
+Player 1 (X) vs Player 2 (O)
+Result: X
+Duration: 10s
+Moves:
+ ('X', 1, 1, '20:13:38')
+ ('O', 1, 2, '20:13:39')
+ ('X', 0, 0, '20:13:40')
+ ('O', 2, 1, '20:13:40')
+ ('X', 0, 2, '20:13:42')
+ ('O', 1, 0, '20:13:42')
+ ('X', 2, 0, '20:13:46')
+==================================================
+
+==================================================
+Mode: Computer | Difficulty: Easy
+Player 1 (X) vs Player 2 (O)
+Result: O
+Duration: 8s
+Moves:
+ ('X', 1, 1, '20:55:49')
+ ('O', 0, 0, '20:55:50')
+ ('X', 1, 2, '20:55:50')
+ ('O', 2, 2, '20:55:50')
+ ('X', 0, 2, '20:55:51')
+ ('O', 1, 0, '20:55:51')
+ ('X', 0, 1, '20:55:52')
+ ('O', 2, 0, '20:55:53')
+==================================================
